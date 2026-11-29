@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/su541/cert-manager-desec-webhook/compare/v2.0.0...v2.0.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update otel to v1.47.0 and other dependenciesFix/deps security ([#17](https://github.com/su541/cert-manager-desec-webhook/issues/17)) ([1baa6cd](https://github.com/su541/cert-manager-desec-webhook/commit/1baa6cd0bf309b7378d5dd9d21169ad967bd3260))
+
 ## [2.0.0](https://github.com/su541/cert-manager-desec-webhook/compare/v1.0.1...v2.0.0) (2026-11-24)
 
 
