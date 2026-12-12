@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.2](https://github.com/su541/cert-manager-desec-webhook/compare/v2.0.1...v2.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **chart:** use numeric UID for non-root user ([#20](https://github.com/su541/cert-manager-desec-webhook/issues/20)) ([fe1bab4](https://github.com/su541/cert-manager-desec-webhook/commit/fe1bab45b97d2acc6610375c1c5389ca7c935ae1))
+
 ## [2.0.1](https://github.com/su541/cert-manager-desec-webhook/compare/v2.0.0...v2.0.1) (2026-11-29)
 
 
