@@ -19,6 +19,7 @@ LABEL org.opencontainers.image.source="https://github.com/su541/cert-manager-des
 
 COPY --from=build /workspace/webhook /usr/local/bin/webhook
 
-USER nonroot:nonroot
+# numeric UID/GID of the distroless "nonroot" user, so runAsNonRoot can be verified
+USER 65532:65532
 
 ENTRYPOINT ["/usr/local/bin/webhook"]
